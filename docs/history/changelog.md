@@ -2,7 +2,7 @@
 
 최종 갱신: 2026-12-14
 
-최신 항목이 위에 온다. PR로 병합된 변경은 PR 번호와 `main`의 커밋 해시를 함께 적는다.
+최신 항목이 위에 온다. PR로 병합된 변경은 PR 번호와 병합 대상 브랜치(`develop` 또는 `main`)의 커밋 해시를 함께 적는다. 병합 전에는 브랜치 이름으로 적고, 병합한 뒤 바꾼다.
 
 ## 2026-12-14 — 전수 분석, 브랜치 정리, git flow 도입, 문서 재정리
 
@@ -14,9 +14,9 @@
   - `main`(`b21087d`)에서 `develop`을 만들어 GitHub 기본 브랜치로 정했다.
   - rebase 병합을 껐다.
 - **로컬 정리**: `.DS_Store`, `dist/`, `.github/modernize/`를 지웠다(git 추적 대상 아님). `.github/modernize/`는 VS Code 확장이 곧바로 다시 만들었다.
-- **PR `feature/korean-docs-reorganization` → `develop`**(이 문서를 추가한 PR)
-  - `be9f47f` `chore: 사용하지 않는 템플릿 파일 제거`: `src/assets/react.svg`를 지웠다.
-  - `docs:` 커밋
+- **PR #4 문서 재정리 (`develop` `34955a7`)**: head `feature/korean-docs-reorganization`, squash 병합. git flow 도입 뒤 `develop`으로 연 첫 PR이다. PR 안의 개별 커밋 3개(`be9f47f`, `1dcf4f8`, `3c6a669`)는 GitHub의 `refs/pull/4/head`에 남아 있다.
+  - `src/assets/react.svg`를 지웠다(쓰지 않는 템플릿 파일).
+  - 문서
     - README를 한국어로 다시 썼다. `README.en.md`를 추가했다.
     - `DEPLOYMENT.md`를 [배포 문서](../operations/deployment.md)로 옮기며 고쳤다.
     - `docs/` 체계(product, architecture, operations, history)와 [기획 이전 문서](../product/handoff.md)를 추가했다.

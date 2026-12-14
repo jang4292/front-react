@@ -11,8 +11,8 @@
 | 판정         | **개발 중단, 보관 예정**([D-012](../architecture/decisions.md#d-012-개발-중단과-기획-이전))                |
 | 기획 이전    | [기획 이전 문서](handoff.md) 작성 완료. 대상 프로젝트 전달은 아직 하지 않았다                              |
 | 버전         | `package.json` `0.0.0`. 릴리스 태그 없음                                                                   |
-| 브랜치       | `main`(`b21087d`, PR #3까지 반영), `develop`(2026-12-14 `main`에서 생성, GitHub 기본 브랜치)               |
-| 진행 중 작업 | `feature/korean-docs-reorganization` → `develop` PR(문서 재정리)                                           |
+| 브랜치       | `main`(`b21087d`, PR #3까지 반영), `develop`(`34955a7`, PR #4까지 반영. GitHub 기본 브랜치)                |
+| 진행 중 작업 | 없음. 문서 재정리는 PR #4로 `develop`에 병합됐다                                                           |
 | 정적 검사    | `npm ci`, `eslint .`, `tsc -b`, `vite build` 통과(2026-12-14, [검증 기록](../history/verification-log.md)) |
 | 미검증       | 브라우저 화면 조작, 실제 API 연동, EC2·Nginx 배포. 모두 `NOT RUN`                                          |
 | 알려진 결함  | §4 F-1\~F-14. 보관 방침에 따라 고치지 않는다                                                               |
@@ -22,7 +22,7 @@
 | 순서 | 할 일                                                                                                              | 상태      |
 | ---- | ------------------------------------------------------------------------------------------------------------------ | --------- |
 | 1    | 전수 분석, 브랜치·로컬 생성물 정리, git flow 도입([정리 보고서](../history/2026-12-14-cleanup-report.md))          | 완료      |
-| 2    | 문서 재정리 PR(`feature/korean-docs-reorganization` → `develop`)을 squash 병합한다                                 | 대기      |
+| 2    | 문서 재정리 PR #4(`feature/korean-docs-reorganization` → `develop`)를 squash 병합한다(`34955a7`)                   | 완료      |
 | 3    | `release/0.1.0`을 만들고 `package.json`의 `version`을 `0.1.0`으로 올린다. 이 문서 §1을 "보관"으로 갱신한다         | 대기      |
 | 4    | PR `release/0.1.0 → main`을 **merge commit**으로 병합한다. `main`에 태그 `v0.1.0`을 붙이고 GitHub Release를 만든다 | 대기      |
 | 5    | 역병합 PR `main → develop`을 **merge commit**으로 병합한다. `release/0.1.0`을 삭제한다                             | 대기      |
