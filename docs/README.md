@@ -8,21 +8,21 @@ front-react 관리자 패널의 기획, 설계, 운영, 이력 문서를 모은 
 
 ## 문서 지도
 
-| 폴더                 | 문서                                                                 | 내용                                                                              |
-| -------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| `product/` 기획      | [overview.md](product/overview.md)                                   | 한 줄 정의, 배경, 범위, 보관 방침, 용어                                           |
-|                      | [requirements.md](product/requirements.md)                           | 기능·비기능 요구사항과 구현 상태, 근거 파일, 코드가 가정하는 API 계약             |
-|                      | [screens.md](product/screens.md)                                     | 라우트, 화면별 구성과 문구, 테마, 반응형 분기점                                   |
-|                      | [handoff.md](product/handoff.md)                                     | **다른 프로젝트로 넘길 기획 요약**: 이전할 것, 이전하지 않을 것, 대상에서 정할 것 |
-|                      | [roadmap.md](product/roadmap.md)                                     | 현재 상태(유일한 기록), 보관 절차, 결정 대기, 재개 시 개선 후보                   |
-| `architecture/` 설계 | [overview.md](architecture/overview.md)                              | 기술 구성, 디렉터리, 인증 흐름, API 클라이언트, 상태, 스타일, 빌드 설정           |
-|                      | [decisions.md](architecture/decisions.md)                            | 설계 결정(D-001\~D-013)과 이유                                                    |
-| `operations/` 운영   | [development.md](operations/development.md)                          | 개발 환경, 명령, 환경 변수의 실제 동작, Mock 로그인, 로컬 생성물                  |
-|                      | [deployment.md](operations/deployment.md)                            | 정적 빌드, EC2·Nginx 배포, 프록시, 문제 해결, 보안                                |
-|                      | [workflow.md](operations/workflow.md)                                | git flow 브랜치 전략, 릴리스·핫픽스 절차, 검증 게이트, 커밋·문서 규칙             |
-| `history/` 이력      | [changelog.md](history/changelog.md)                                 | 커밋·PR별 변경 이력                                                               |
-|                      | [verification-log.md](history/verification-log.md)                   | 날짜별 실제 검증 실행 결과                                                        |
-|                      | [2026-12-14-cleanup-report.md](history/2026-12-14-cleanup-report.md) | 2026-12-14 정리 작업 보고서(전수 분석, 브랜치·로컬 파일 정리, 문서 재정리)        |
+| 폴더                 | 문서                                                                 | 내용                                                                                                 |
+| -------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `product/` 기획      | [overview.md](product/overview.md)                                   | 한 줄 정의, 배경, 범위, 보관 방침, 용어                                                              |
+|                      | [requirements.md](product/requirements.md)                           | 기능·비기능 요구사항과 구현 상태, 근거 파일, 코드가 가정하는 API 계약                                |
+|                      | [screens.md](product/screens.md)                                     | 라우트, 화면별 구성과 문구, 테마, 반응형 분기점                                                      |
+|                      | [handoff.md](product/handoff.md)                                     | **다른 프로젝트로 넘길 기획 요약**: 이전할 것, 이전하지 않을 것, 대상에서 정할 것                    |
+|                      | [roadmap.md](product/roadmap.md)                                     | 현재 상태(유일한 기록), 보관 절차, 결정 대기, 재개 시 개선 후보                                      |
+| `architecture/` 설계 | [overview.md](architecture/overview.md)                              | 기술 구성, 디렉터리, 인증 흐름, API 클라이언트, 상태, 스타일, 빌드 설정                              |
+|                      | [decisions.md](architecture/decisions.md)                            | 설계 결정(D-001\~D-013)과 이유                                                                       |
+| `operations/` 운영   | [development.md](operations/development.md)                          | 개발 환경, 명령, 환경 변수의 실제 동작, Mock 로그인, 로컬 생성물                                     |
+|                      | [deployment.md](operations/deployment.md)                            | 정적 빌드, EC2·Nginx 배포, 프록시, 문제 해결, 보안                                                   |
+|                      | [workflow.md](operations/workflow.md)                                | git flow 브랜치 전략, PR 방식 릴리스·핫픽스 절차, git-flow CLI와의 차이, 검증 게이트, 커밋·문서 규칙 |
+| `history/` 이력      | [changelog.md](history/changelog.md)                                 | 커밋·PR별 변경 이력                                                                                  |
+|                      | [verification-log.md](history/verification-log.md)                   | 날짜별 실제 검증 실행 결과                                                                           |
+|                      | [2026-12-14-cleanup-report.md](history/2026-12-14-cleanup-report.md) | 2026-12-14 정리 작업 보고서(전수 분석, 브랜치·로컬 파일 정리, 문서 재정리)                           |
 
 ## 읽는 순서
 
