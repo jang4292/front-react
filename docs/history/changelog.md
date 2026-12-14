@@ -4,6 +4,20 @@
 
 최신 항목이 위에 온다. PR로 병합된 변경은 PR 번호와 병합 대상 브랜치(`develop` 또는 `main`)의 커밋 해시를 함께 적는다. 병합 전에는 브랜치 이름으로 적고, 병합한 뒤 바꾼다.
 
+## 2026-12-14 — v0.1.0 보관 릴리스 (PR #5·#6)
+
+git flow 도입 뒤 첫 릴리스이자 보관 시점의 기준 릴리스다. 새 기능은 없다.
+
+- `release/0.1.0`(분기 원본 `develop` `34955a7`)의 릴리스 준비 커밋
+  - `986d446` `chore(release): 버전 0.1.0`: `package.json`, `package-lock.json`
+  - `43975c0` `docs: PR #4 병합 결과 반영`
+  - `7934a6d` `docs: PR 방식 릴리스 절차와 git-flow CLI 차이 설명`
+  - `4d6d360` `docs: v0.1.0 릴리스 상태와 검증 기록`
+- **PR #5** `release/0.1.0 → main`: merge commit으로 병합(`2bc01ab`).
+- **태그** `v0.1.0`: annotated, `2bc01ab`. [GitHub Release](https://github.com/jang4292/front-react/releases/tag/v0.1.0)도 만들었다.
+- **PR #6** `main → develop`: 역병합, merge commit으로 병합(`7469566`). `main`과 `develop`의 트리가 같아졌다.
+- `release/0.1.0`을 원격과 로컬에서 지웠다.
+
 ## 2026-12-14 — 전수 분석, 브랜치 정리, git flow 도입, 문서 재정리
 
 상세는 [정리 보고서](2026-12-14-cleanup-report.md)에 있다.
