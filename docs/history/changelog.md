@@ -1,0 +1,64 @@
+# 변경 이력
+
+최종 갱신: 2026-12-14
+
+최신 항목이 위에 온다. PR로 병합된 변경은 PR 번호와 `main`의 커밋 해시를 함께 적는다.
+
+## 2026-12-14 — 전수 분석, 브랜치 정리, git flow 도입, 문서 재정리
+
+상세는 [정리 보고서](2026-12-14-cleanup-report.md)에 있다.
+
+- **브랜치 정리**: 로컬 브랜치 `0a`, `feature/new-clean`, `feature/cleanup`을 지웠다. 모두 `main`에 반영돼 있었다.
+- **저장소 설정**
+  - 원격 URL을 `jang4292/front-react`로 바꿨다.
+  - `main`(`b21087d`)에서 `develop`을 만들어 GitHub 기본 브랜치로 정했다.
+  - rebase 병합을 껐다.
+- **로컬 정리**: `.DS_Store`, `dist/`, `.github/modernize/`를 지웠다(git 추적 대상 아님).
+- **PR `feature/korean-docs-reorganization` → `develop`**(이 문서를 추가한 PR)
+  - `be9f47f` `chore: 사용하지 않는 템플릿 파일 제거`: `src/assets/react.svg`를 지웠다.
+  - `docs:` 커밋
+    - README를 한국어로 다시 썼다. `README.en.md`를 추가했다.
+    - `DEPLOYMENT.md`를 [배포 문서](../operations/deployment.md)로 옮기며 고쳤다.
+    - `docs/` 체계(product, architecture, operations, history)와 [기획 이전 문서](../product/handoff.md)를 추가했다.
+
+## 2026-08-30 — PR #3 로그인·로그아웃·회원가입 갱신 (`b21087d`)
+
+head `feature/cleanup`, squash 병합.
+
+- 회원가입 화면 `/register`를 추가했다(아이디·비밀번호·닉네임, 필수값 검증, API 미연결).
+- 로그인 화면에 "계정이 없으신가요? 회원가입" 링크를 달았다. 로그인한 상태로 `/register`에 오면 `/`로 보낸다.
+- 음악 등록 화면을 입력 폼으로 바꿨다(제목, 아티스트, BGM 파일, URL, 필수값 검증, API 미연결).
+- 메뉴에 Musics(`/musics`) 항목을 추가했다.
+- `vite.config.ts`에 `base: './'`를 추가했다.
+
+## 2026-08-30 — PR #2 데모 플레이어 (`34409cb`)
+
+head `copilot/create-basic-temporary-page`, squash 병합. GitHub Copilot 코딩 에이전트 작업에서 시작했다.
+
+- Web Audio 합성음 플레이어 화면 `src/pages/Musics.tsx`를 추가했다. 가상 트랙 3개, 재생·일시정지·이전·다음·음량, 기기·방향 감지가 있다.
+- `/musics` 라우트를 보호 라우트와 Layout 밖에 추가했다.
+- PR의 개별 커밋은 4개다: Initial plan, Musics player page created, Fixed some files for PR resolving conflict, Minimize PR diff for musics route.
+
+## 2025-12-13 — 음악 메뉴 추가 (`a294ddf`)
+
+`main`에 직접 커밋했다.
+
+- 메뉴에 Music List(`/music-list`)와 Upload Music(`/music-upload`)을 추가했다. 두 화면 모두 자리표시였다.
+- `App.tsx`의 라우트를 화면마다 `ProtectedRoute`와 `Layout`으로 감싸는 형태로 다시 짰다.
+
+## 2025-12-12 — PR #1 관리자 패널 골격 (`3f26521`\~`d69b864`)
+
+head `copilot/create-basic-temporary-page`. GitHub Copilot 코딩 에이전트가 작성했다. 커밋 3개가 그대로 `main`에 들어갔다.
+
+- `3f26521`: 관리자 패널 구현
+  - React 19, Vite, TypeScript, MUI, Tailwind, Zustand, Axios, React Router 구성
+  - 로그인과 Mock 로그인, 보호 라우트, 반응형 Layout
+  - 대시보드·설정 화면
+  - 401 자동 로그아웃
+  - `nginx.conf.example`, `.env.example`, 영문 README
+- `033866b`: 쓰지 않는 `App.css`를 지웠다.
+- `d69b864`: 영문 배포 가이드 `DEPLOYMENT.md`를 추가했다.
+
+## 2025-12-12 — 저장소 생성 (`fa5674d`)
+
+`.gitignore`, `LICENSE`(MIT), `README.md`를 추가했다.
