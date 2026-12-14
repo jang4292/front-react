@@ -2,8 +2,8 @@
 
 **English** | [한국어](README.md)
 
-> **Development stopped, to be archived (2026-12-14).**
-> The product planning in this repository has been summarized in a [handoff document](docs/product/handoff.md) (Korean) to be carried into another project. No new features will be added here. Detailed documentation under `docs/` is written in Korean.
+> **Development stopped, archived (2026-12-14).**
+> The product planning in this repository has been summarized in a [handoff document](docs/product/handoff.md) (Korean) and handed over to another project (a private repository) on 2026-12-14. No new features will be added here. Detailed documentation under `docs/` is written in Korean.
 
 An admin panel prototype built with React 19, TypeScript, Vite and MUI. It is a generic shell (login, protected routes, responsive drawer layout) with music management menus added on top: a music list, a music registration form and a demo player. There is no backend in this repository. All API calls go to `/api`, which the dev server or Nginx proxies to a backend.
 
