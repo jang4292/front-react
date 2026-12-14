@@ -84,6 +84,10 @@
   - `main`은 릴리스된 상태만 둔다.
   - `feature/*`는 `develop`으로 squash 병합한다. `release/*`·`hotfix/*`와 역병합은 merge commit으로 병합한다.
   - rebase 병합은 끈다. 병합 후 head 브랜치 자동 삭제는 끈 채로 둔다.
+- **시행**(2026-12-14)
+  - `main`(`b21087d`)에서 `develop`을 만들었다.
+  - GitHub 기본 브랜치를 `develop`으로 바꾸고 rebase 병합을 껐다.
+  - `develop` 대상 첫 PR은 #4(`34955a7`, squash)다.
 - **이유**: 보관 전에 문서 재정리를 PR로 검토하고, 보관 시점의 상태를 릴리스 태그로 남긴다.
 - **결과**
   - 문서 변경은 릴리스하기 전까지 `main`에 보이지 않는다.
