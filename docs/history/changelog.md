@@ -13,7 +13,7 @@
   - 원격 URL을 `jang4292/front-react`로 바꿨다.
   - `main`(`b21087d`)에서 `develop`을 만들어 GitHub 기본 브랜치로 정했다.
   - rebase 병합을 껐다.
-- **로컬 정리**: `.DS_Store`, `dist/`, `.github/modernize/`를 지웠다(git 추적 대상 아님).
+- **로컬 정리**: `.DS_Store`, `dist/`, `.github/modernize/`를 지웠다(git 추적 대상 아님). `.github/modernize/`는 VS Code 확장이 곧바로 다시 만들었다.
 - **PR `feature/korean-docs-reorganization` → `develop`**(이 문서를 추가한 PR)
   - `be9f47f` `chore: 사용하지 않는 템플릿 파일 제거`: `src/assets/react.svg`를 지웠다.
   - `docs:` 커밋

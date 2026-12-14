@@ -81,4 +81,4 @@ Mock 토큰으로 실제 API를 호출하면 서버가 401을 돌려준다. 그�
 | `.DS_Store`          | macOS Finder                                                  | 프로젝트와 무관하다                                                                       |
 | `.github/modernize/` | VS Code의 Java→Azure 마이그레이션(Copilot modernization) 확장 | 프로젝트와 무관한 에이전트 훅이다. 자체 `.gitignore`로 무시된다. 확장이 다시 만들 수 있다 |
 
-2026-12-14에 `.DS_Store`, `dist/`, `.github/modernize/`를 지웠다([정리 보고서](../history/2026-12-14-cleanup-report.md#4-로컬-파일-점검)).
+2026-12-14에 `.DS_Store`, `dist/`, `.github/modernize/`를 지웠다. `.github/modernize/`는 VS Code가 열려 있는 동안 확장이 곧바로 다시 만들었다. 커밋되지 않으므로 그대로 둔다([정리 보고서](../history/2026-12-14-cleanup-report.md#4-로컬-파일-점검)).
